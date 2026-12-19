@@ -11,3 +11,5 @@ config/iris.properties
 # Packwiz Helper: files that are only hosted here for download
 /wuschu-0.1.0.jar
 /mods/wuschu-0.1.0.jar
+# GitHub Pages: serve files whose names start with a dot (config/axiom/.../.defaults)
+.nojekyll
