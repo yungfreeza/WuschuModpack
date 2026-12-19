@@ -1,0 +1,6 @@
+{
+  "spikeRecorder": true,
+  "spikeMillis": 400,
+  "spikeCooldownSeconds": 120,
+  "keepSpikeReports": 30
+}

@@ -1,0 +1,12 @@
+# Per-player or machine state that must not be shipped
+config/litematica/
+config/jei/world/
+config/jei/server/world/
+config/axiom/blueprints/
+config/axiom/hotbars/
+config/axiom/imgui.ini
+config/wuschu/heads/
+config/sodium-fingerprint.json
+config/iris.properties
+# Packwiz Helper: files that are only hosted here for download
+/wuschu-0.1.0.jar

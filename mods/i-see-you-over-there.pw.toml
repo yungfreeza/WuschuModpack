@@ -1,0 +1,13 @@
+name = "I see you over there!"
+filename = "i-see-you-over-there-1.0.5+1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9XQIg3HN/versions/VSbA3NZl/i-see-you-over-there-1.0.5%2B1.21.jar"
+hash-format = "sha512"
+hash = "840f943a09a3dcdf854031b4cee2e4ed9d73ec0dcbcec6371af6409a298be8578dad8896e6b7d1a3598ad20035b92a4fabce1edf1cec94fe37f7e6017693d88e"
+
+[update]
+[update.modrinth]
+mod-id = "9XQIg3HN"
+version = "VSbA3NZl"

@@ -1,13 +1,13 @@
 name = "Deeper and Darker"
-filename = "deeperdarker-fabric-1.21-2.0.0-beta.2.jar"
+filename = "deeperdarker-fabric-1.21-2.0.0-beta.4.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fnAffV0n/versions/vRy0u402/deeperdarker-fabric-1.21-2.0.0-beta.2.jar"
+url = "https://cdn.modrinth.com/data/fnAffV0n/versions/QnZxDRYL/deeperdarker-fabric-1.21-2.0.0-beta.4.jar"
 hash-format = "sha512"
-hash = "21c1fc307843b84aaaf45fab73428507fde379ae2ae37c537b4203306c30629b540049e761a9b783a27d9df891d1284b51fba72e07eb99d92c8f43fb48feb953"
+hash = "520e6e35d5b94dfd0199fcfe5db6f737c5702c21e2e9efa4976de155ad1c164626006f5c43883182c94bd8eb02d0ba76bedbd45f2726e77c005d2a3660c9e4ac"
 
 [update]
 [update.modrinth]
 mod-id = "fnAffV0n"
-version = "vRy0u402"
+version = "QnZxDRYL"

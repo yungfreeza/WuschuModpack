@@ -1,0 +1,13 @@
+name = "Particular ✨ Reforged"
+filename = "particular-1.21.1-Fabric-1.6.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/pYFUU6cq/versions/KA8lmzMk/particular-1.21.1-Fabric-1.6.3.jar"
+hash-format = "sha512"
+hash = "e6e7cac5bd3d5631145e3b91847e82409fe416db248c428c79fd737c5b4f4f7d8029159e723a53a901769a47018cfe4c79737552ba2b0a557453e6ed6d1a7bbd"
+
+[update]
+[update.modrinth]
+mod-id = "pYFUU6cq"
+version = "KA8lmzMk"

@@ -1,0 +1,13 @@
+name = "ShatterLib | OctoLib"
+filename = "OctoLib-FABRIC-0.6.3.3+1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RH2KUdKJ/versions/gzGvSo8t/OctoLib-FABRIC-0.6.3.3%2B1.21.jar"
+hash-format = "sha512"
+hash = "eed150edacd4a8c79aba0823ec460dec6ed43441203639fc7692a414252399ba436539f6fc2a184fc55e3f64cb42434aa6689144074dfb1218c4d16ae13bd0b1"
+
+[update]
+[update.modrinth]
+mod-id = "RH2KUdKJ"
+version = "gzGvSo8t"

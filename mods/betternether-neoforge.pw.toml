@@ -1,13 +1,13 @@
-name = "BetterNether: New Dawn"
-filename = "better-nether-21.0.24-fabric.jar"
+name = "Better Nether"
+filename = "better-nether-21.0.28.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fxX3RlL5/versions/326mNRp9/better-nether-21.0.24-fabric.jar"
+url = "https://cdn.modrinth.com/data/fxX3RlL5/versions/RrBZEd6n/better-nether-21.0.28.jar"
 hash-format = "sha512"
-hash = "70e6715810ba04121251231aa8d00d32502f5371507f7c2ed51c1678f61f8a2861175d0c7f357d74e177d0a571677bda80d699d06a1ad6457cf15115649327a5"
+hash = "15e1d5110298ff2bf236858dbef80238ece8a2441cbf3da5641e1fb5c264542d3741942ddb23ec3a01095388abdf771f39c30a5d50562c6872e803acafae7c6a"
 
 [update]
 [update.modrinth]
 mod-id = "fxX3RlL5"
-version = "326mNRp9"
+version = "RrBZEd6n"

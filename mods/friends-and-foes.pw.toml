@@ -1,13 +1,13 @@
-name = "Friends&Foes (Fabric/Quilt)"
-filename = "friendsandfoes-fabric-5.0.5+mc1.21.1.jar"
+name = "Friends&Foes"
+filename = "friendsandfoes-fabric-5.0.8+mc1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/POQ2i9zu/versions/2DnztKen/friendsandfoes-fabric-5.0.5%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/POQ2i9zu/versions/d5a6SLKn/friendsandfoes-fabric-5.0.8%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "ab9b1762e73db44e10b6dbda0bc8215b032fa4644aa89107eafc940010f9ed8ac1c1872cda0eb760ba319302348999d613b2f6adb18433f3fc30f8c580f5514b"
+hash = "9d2c66c3b81e92f8ca8faf7ee1cf60a0741a0d80058de68a5fe09b929e296cb969a25c4447c603d1248c4f082390700ab442b10ebfb027dd2e51ae7eb4ae7abb"
 
 [update]
 [update.modrinth]
 mod-id = "POQ2i9zu"
-version = "2DnztKen"
+version = "d5a6SLKn"

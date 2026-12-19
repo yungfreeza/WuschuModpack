@@ -1,0 +1,13 @@
+{
+   "pack":{
+      "pack_format":34,
+      "description":"Fix for missing textures on debbuged beds"
+   },
+   "language": {
+      "en_us": {
+         "name": "English",
+         "region": "Customised",
+         "bidirectional": false
+      }
+   }
+}

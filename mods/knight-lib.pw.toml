@@ -1,13 +1,13 @@
 name = "Knight Lib"
-filename = "knightlib-fabric-1.21.1-2.1.0.jar"
+filename = "knightlib-fabric-1.21.1-2.1.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hAnl9nbm/versions/R72gZKuH/knightlib-fabric-1.21.1-2.1.0.jar"
+url = "https://cdn.modrinth.com/data/hAnl9nbm/versions/80yGpwqE/knightlib-fabric-1.21.1-2.1.1.jar"
 hash-format = "sha512"
-hash = "6ffb26383187c6d27c5f57ff631ae7c3179dafe9ad9994d449c519bc2a973ebf686fce0c433c689aeb6cb9165b9ff2e5a3395ff63dac2bed6e18e55c1e773136"
+hash = "4611b9681a1f113b4135a8e20e561be52703874d310337352ddc1963b8acb66ac5addca281d987e73af942a15e92ae5ece5f36ebbae6f8e18d4ecd899a1a0546"
 
 [update]
 [update.modrinth]
 mod-id = "hAnl9nbm"
-version = "R72gZKuH"
+version = "80yGpwqE"

@@ -1,13 +1,13 @@
-name = "WunderLib: New Dawn"
-filename = "wunderlib-21.0.10-fabric.jar"
+name = "WunderLib"
+filename = "wunderlib-21.0.11-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/HZmhgdJk/versions/xJ6ulkHD/wunderlib-21.0.10-fabric.jar"
+url = "https://cdn.modrinth.com/data/HZmhgdJk/versions/vZ89qSrz/wunderlib-21.0.11-fabric.jar"
 hash-format = "sha512"
-hash = "65d5e47219dc2213a851ec39e2b1e276a4d26dbdd1ff149e9a1f4791b0ceede847723735f30b3fd9fd7cf58f95314d94f45b839c12c2e3196cca9fadbc7d7442"
+hash = "b0037c7e3ad7c551e2368ac3d38b4f97e1f6f1d2ffdfb9cfb89ebe3d3b115d766b9ee59c323c9799de48bcf13651bb4dd2ffe612335ac0f2c682fea468a21dcb"
 
 [update]
 [update.modrinth]
 mod-id = "HZmhgdJk"
-version = "xJ6ulkHD"
+version = "vZ89qSrz"

@@ -1,13 +1,13 @@
 name = "Waystones"
-filename = "waystones-fabric-1.21.1-21.1.47.jar"
+filename = "waystones-fabric-1.21.1-21.1.48.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/LOpKHB2A/versions/Uv6FtJUQ/waystones-fabric-1.21.1-21.1.47.jar"
+url = "https://cdn.modrinth.com/data/LOpKHB2A/versions/uapItfsF/waystones-fabric-1.21.1-21.1.48.jar"
 hash-format = "sha512"
-hash = "0ac346ad284a9416036d08a4dbd27b975ca0827c22fcbff31ef0c727e579ae9ea2aa7838717426830b4173e29c6115b2489d49c36d816ef514f8fb6b5530df17"
+hash = "461d691cb2569f0b32d340528b177e47438d66bfcaf8b5289b61ddcd429b9b9b0c8dbe40225cbda5321f90ae8719d92bee5c38c794377936540ae5820fb56716"
 
 [update]
 [update.modrinth]
 mod-id = "LOpKHB2A"
-version = "Uv6FtJUQ"
+version = "uapItfsF"

@@ -1,0 +1,8 @@
+name = "wuschu-0.1.0"
+filename = "wuschu-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://yungfreeza.github.io/WuschuModpack/wuschu-0.1.0.jar"
+hash-format = "sha512"
+hash = "8881c54600597116a760c717595b4d7fb92ad11f35949c870187bcd81461340b6d31019d8f80083b7029f6bcf755daa32aebf0475f6f08577f00250d81c438c6"
