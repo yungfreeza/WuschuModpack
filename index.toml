@@ -1427,7 +1427,7 @@ metafile = true
 
 [[files]]
 file = "mods/wuschu-0-1-0.pw.toml"
-hash = "c2ddfc8a8fce7cac2e4ca779df89032774f4cd8a7130d2262b5826bbf1295fb6"
+hash = "e264cadd8fadd9848e500d6ef84f6b77c095eb5a43ac29ef9b69d734fd430964"
 metafile = true
 
 [[files]]
