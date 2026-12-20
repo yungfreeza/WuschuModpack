@@ -218,7 +218,7 @@ hash = "8d3ae8c9240fc60475fbb98a87b7e2e0874703b173a449fb346fb0857ada7bba"
 
 [[files]]
 file = "config/connectiblechains.json"
-hash = "f50f145a15545b4d2141f43f16d15579742ab168b08f7fbbf7ac7fd92db76568"
+hash = "0ac59d65f66daccfe71dcde198369dbb0059524898de3c8daa7c6de28effad30"
 
 [[files]]
 file = "config/consumableoptimizer.json"
@@ -486,7 +486,7 @@ hash = "df5f484911c7b9bdf1c57c62147a696a9a97dfcc3401e295077056352c1eda8f"
 
 [[files]]
 file = "config/lambdynlights.toml"
-hash = "9e5a1d65305591f7fadcfa0a4ec845bcc216d4bbc9f521a7781bf0b451253f39"
+hash = "e9b52cbbe5e509c9e47b511b8b11c3b6f275bc60c1eadd9c025ad91ff6990989"
 
 [[files]]
 file = "config/languagereload.json"
@@ -566,7 +566,7 @@ hash = "8f3180f40009b18c26b037d470261b8d6273fe5165a068a98e582c784acb30f7"
 
 [[files]]
 file = "config/obe.json"
-hash = "7789dc17ca1f5cdfaf9322dd1a07363058cb2d3067bfccee966b0c9078a9e25c"
+hash = "150bb38b4a644d6aa761411e40c4d05342efca899ba0a121cd5bfef54dc96af5"
 
 [[files]]
 file = "config/packetfixer.properties"
@@ -662,7 +662,7 @@ hash = "dfd3c376da793d255a0f9146bf47fe76d0a70f4a1034e8da6265d7f9eff668ad"
 
 [[files]]
 file = "config/takeitout.json"
-hash = "d3b14f845418f98124ff0d0123c127b6960b3d629a2533ce38c3a5745b9b938a"
+hash = "1be3fcd663207f6a0f074f428046421ffa09a2ed3bde4e3ca05008cf42872030"
 
 [[files]]
 file = "config/terrablender.toml"
@@ -798,7 +798,7 @@ hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
 
 [[files]]
 file = "config/xaero/world-map/profiles/default.cfg"
-hash = "5422abf9c83fedef6509144293fad20f588d4bb6ce0cf1af78cbcd2bcd0d2ccf"
+hash = "8024db70aff25640155c38e8ff763a16982e6f5a39981a7ccfa4803bc9bcea1f"
 
 [[files]]
 file = "config/xaero/world-map/server_profiles/default.cfg"
@@ -837,7 +837,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "93e0ec3eb347f63a50640998d1ab2f7e415c8c059a21fe40135cde56af76b2b7"
+hash = "3a2a800ba1853ca44bda5231dc1a31e4a1908f97add3c0a93326177781c3cbec"
 metafile = true
 
 [[files]]
@@ -1042,7 +1042,7 @@ metafile = true
 
 [[files]]
 file = "mods/friends-and-foes.pw.toml"
-hash = "b35a16787cb64312eb758dbef4088f6ab9a3cc0544532435b337cb401227fa2d"
+hash = "d70865b48d6544e0b1443abc89de9ef3895ed050ed3c3a54ef0a267e2e9b7700"
 metafile = true
 
 [[files]]
@@ -1342,12 +1342,12 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "a9679fae57976413e2c3b2e0d54dbb95755ad7581a469f8436252f75d73d9bdb"
+hash = "7f061e5324489c6aacca12bbcee37ac1f74b485254695098a553d537b6772c09"
 metafile = true
 
 [[files]]
 file = "mods/takeitout.pw.toml"
-hash = "d27895ed16f673fa3e7ff069c5b210168488b1f340d5fae91dc1707ff495480b"
+hash = "7c0d88788801abc5cc0cb18a5096d97fd2ea909b10ad50e3f5f1ff88db0fc1b1"
 metafile = true
 
 [[files]]
@@ -1427,7 +1427,7 @@ metafile = true
 
 [[files]]
 file = "mods/wuschu-0-1-0.pw.toml"
-hash = "8723d6362d8e1b095f471386b6654fb6199dadd519a12ed0c52cd09301d45f16"
+hash = "95b0b751c5cd249151c96f2fae87632586410f1b7db63e87dda20bd9349834b6"
 metafile = true
 
 [[files]]

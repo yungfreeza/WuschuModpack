@@ -1,3 +1,4 @@
 {
-  "sign_text_culling": "false"
+  "sign_text_culling": "false",
+  "block_entity_render_distance": "40"
 }

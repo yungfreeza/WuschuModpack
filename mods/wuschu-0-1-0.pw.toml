@@ -5,4 +5,4 @@ side = "both"
 [download]
 url = "https://yungfreeza.github.io/WuschuModpack/wuschu-0.1.0.jar"
 hash-format = "sha512"
-hash = "70d0be99bc0a795a46e6b66113a75f298f0efa0c1056b92c5ac32d611310bd8e5182dad146a007357e3fa6fe0ee4b5e7dda8ab6d4470ea736de882b7c58c1e3e"
+hash = "60b961546c6427fc72c83efaaf9803325d6f037e29435425c0e4fc114f049cf2ff5a52f814c950d5419be7749c76f43ad65095f4734a584c1c8ca2fbdc798404"
